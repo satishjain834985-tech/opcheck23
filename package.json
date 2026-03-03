@@ -1,0 +1,25 @@
+{
+  "name": "new-folder-(3)",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satishjain834985-tech/opcheck.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/satishjain834985-tech/opcheck/issues"
+  },
+  "homepage": "https://github.com/satishjain834985-tech/opcheck#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
